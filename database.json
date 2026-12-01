@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 6784,
-    "updatedAt": 1796127673162,
+    "rev": 6785,
+    "updatedAt": 1796127687002,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "2cbbeb2f-ff1f-4741-82dd-68acd1cb8ae0",
+      "symbol": "GSK.L",
+      "name": "GSK",
+      "type": "stock",
+      "currency": "GBp",
+      "exchange": "LSE",
+      "mic": "XLON",
+      "flag": "🇬🇧",
+      "fv": null,
+      "mos1": 1800,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796127680990,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "2e8901f8-4b8b-4f13-a937-7a429ee943a9",
       "symbol": "SHEL.L",
