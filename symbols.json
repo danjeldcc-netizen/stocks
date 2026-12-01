@@ -1,5 +1,6 @@
 {
   "symbols": [
+    "SHEL.L",
     "BP.L",
     "LLOY.L",
     "SVT.L",
@@ -20,5 +21,5 @@
     "LGGNY",
     "RELX.US"
   ],
-  "updatedAt": 1796127527252
+  "updatedAt": 1796127536180
 }
