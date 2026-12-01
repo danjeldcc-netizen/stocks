@@ -1,8 +1,16 @@
 {
   "symbols": [
+    "LLOY.L",
+    "SVT.L",
+    "HSBA.L",
+    "RIO.L",
+    "BHPB.L",
+    "BATS.L",
+    "AZN.L",
+    "RMV.L",
+    "IQQD.DE",
     "RMD",
     "ZTS",
-    "RMVEY",
     "AVVIY",
     "AZN",
     "AMZN",
@@ -11,5 +19,5 @@
     "LGGNY",
     "RELX.US"
   ],
-  "updatedAt": 1795790956065
+  "updatedAt": 1796114116817
 }
