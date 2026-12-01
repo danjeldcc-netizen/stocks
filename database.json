@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 7118,
-    "updatedAt": 1796130787219,
+    "rev": 7119,
+    "updatedAt": 1796130821218,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -41,11 +41,11 @@
       "mos2": null,
       "notes": "ciklično",
       "addedAt": 1796127535712,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 3731,
+      "prevClose": 3691.5,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796130795848
     },
     {
       "id": "64a93bac-e9b9-49b1-b0f2-3720a7f5e21a",
@@ -61,11 +61,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796123604884,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 566.4,
+      "prevClose": 562.4000244140625,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796130797392
     },
     {
       "id": "23679907-31bf-4b63-ab7d-447d839efb1c",
@@ -81,11 +81,11 @@
       "mos2": 90,
       "notes": "",
       "addedAt": 1796108192187,
-      "price": 95.68,
+      "price": 96.02,
       "prevClose": 96.05999755859375,
       "source": "yh",
       "demo": false,
-      "updated": 1796123300486
+      "updated": 1796130802451
     },
     {
       "id": "109f891e-242c-4bcb-b108-11b7b3a7e8a4",
@@ -101,11 +101,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796108017447,
-      "price": 3292,
+      "price": 3282,
       "prevClose": 3282,
       "source": "yh",
       "demo": false,
-      "updated": 1796123300489
+      "updated": 1796130807101
     },
     {
       "id": "25b0d7c6-a242-4cb7-965b-b106f8e7184c",
@@ -121,11 +121,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107920394,
-      "price": 1267.4,
+      "price": 1271.4,
       "prevClose": 1259.4000244140625,
       "source": "yh",
       "demo": false,
-      "updated": 1796123300494
+      "updated": 1796130812428
     },
     {
       "id": "4001f960-c05b-4402-9647-8951edc1e4c0",
@@ -141,11 +141,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107813370,
-      "price": 5968.4,
+      "price": 5979,
       "prevClose": 5894,
       "source": "yh",
       "demo": false,
-      "updated": 1796123300498
+      "updated": 1796130814565
     },
     {
       "id": "4edaec0d-8158-4a7e-a13c-213b6dc51972",
