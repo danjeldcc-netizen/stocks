@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 6350,
-    "updatedAt": 1796123597112,
+    "rev": 6351,
+    "updatedAt": 1796123610897,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "64a93bac-e9b9-49b1-b0f2-3720a7f5e21a",
+      "symbol": "BP.L",
+      "name": "BP",
+      "type": "stock",
+      "currency": "GBp",
+      "exchange": "LSE",
+      "mic": "XLON",
+      "flag": "🇬🇧",
+      "fv": null,
+      "mos1": 470,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796123604884,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "23679907-31bf-4b63-ab7d-447d839efb1c",
       "symbol": "LLOY.L",
