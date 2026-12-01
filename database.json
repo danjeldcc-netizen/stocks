@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 5926,
-    "updatedAt": 1796119640059,
+    "rev": 5927,
+    "updatedAt": 1796119656071,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -21,18 +21,18 @@
       "mos2": 90,
       "notes": "",
       "addedAt": 1796108192187,
-      "price": 96.06,
-      "prevClose": 96.18000030517578,
+      "price": 95.68,
+      "prevClose": 96.05999755859375,
       "source": "yh",
       "demo": false,
-      "updated": 1796112080210
+      "updated": 1796119643163
     },
     {
       "id": "109f891e-242c-4bcb-b108-11b7b3a7e8a4",
       "symbol": "SVT.L",
       "name": "Severn Trent",
       "type": "stock",
-      "currency": "USD",
+      "currency": "GBp",
       "exchange": "LSE",
       "mic": "XLON",
       "flag": "🇬🇧",
@@ -41,11 +41,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796108017447,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 3292,
+      "prevClose": 3282,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796119647457
     },
     {
       "id": "25b0d7c6-a242-4cb7-965b-b106f8e7184c",
@@ -61,11 +61,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107920394,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 1267.4,
+      "prevClose": 1259.4000244140625,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796119648472
     },
     {
       "id": "4001f960-c05b-4402-9647-8951edc1e4c0",
@@ -81,11 +81,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107813370,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 5968.4,
+      "prevClose": 5894,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796119649341
     },
     {
       "id": "4edaec0d-8158-4a7e-a13c-213b6dc51972",
