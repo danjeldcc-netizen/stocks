@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 6845,
-    "updatedAt": 1796128240764,
+    "rev": 6846,
+    "updatedAt": 1796128249698,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -39,7 +39,7 @@
       "fv": null,
       "mos1": 3000,
       "mos2": null,
-      "notes": "",
+      "notes": "ciklično",
       "addedAt": 1796127535712,
       "price": null,
       "prevClose": null,
