@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 7620,
-    "updatedAt": 1796135637321,
+    "rev": 7621,
+    "updatedAt": 1796135649493,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -146,26 +146,6 @@
       "source": "yh",
       "demo": false,
       "updated": 1796134521958
-    },
-    {
-      "id": "4edaec0d-8158-4a7e-a13c-213b6dc51972",
-      "symbol": "BHPB.L",
-      "name": "BHP Group",
-      "type": "stock",
-      "currency": "GBp",
-      "exchange": "LSE",
-      "mic": "XLON",
-      "flag": "🇬🇧",
-      "fv": null,
-      "mos1": 2410,
-      "mos2": null,
-      "notes": "PAZI to NI UK podjetje.",
-      "addedAt": 1796107725818,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
-      "demo": false,
-      "updated": null
     },
     {
       "id": "2a19336c-2d91-4231-99ba-d203c71bbeec",
