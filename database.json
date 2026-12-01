@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 6328,
-    "updatedAt": 1796123389461,
+    "rev": 6329,
+    "updatedAt": 1796123403618,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -99,7 +99,7 @@
       "fv": null,
       "mos1": 2410,
       "mos2": null,
-      "notes": "",
+      "notes": "PAZI to NI UK podjetje.",
       "addedAt": 1796107725818,
       "price": null,
       "prevClose": null,
