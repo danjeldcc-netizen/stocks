@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 5927,
-    "updatedAt": 1796119656071,
+    "rev": 5928,
+    "updatedAt": 1796119677063,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -121,11 +121,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107634259,
-      "price": 4611,
-      "prevClose": 4531,
+      "price": 4666,
+      "prevClose": 4611,
       "source": "yh",
       "demo": false,
-      "updated": 1796112159379
+      "updated": 1796119663620
     },
     {
       "id": "ab55adc4-916c-47e9-b836-c44b3016bf6b",
@@ -141,11 +141,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107520990,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 14026,
+      "prevClose": 13854,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796119666934
     },
     {
       "id": "99378432-4645-4f02-bdac-e5ed8f2fa275",
@@ -161,11 +161,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796050287450,
-      "price": 538,
-      "prevClose": 548,
+      "price": 531.2,
+      "prevClose": 529,
       "source": "yh",
       "demo": false,
-      "updated": 1796106693419
+      "updated": 1796119667862
     },
     {
       "id": "664ed701-b8c2-494b-aad5-745e4fac6cda",
@@ -181,11 +181,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796037101575,
-      "price": 12.094,
-      "prevClose": 12.107999801635742,
+      "price": 12.118,
+      "prevClose": 12.086000442504883,
       "source": "yh",
       "demo": false,
-      "updated": 1796106694119
+      "updated": 1796119670767
     },
     {
       "id": "5e54f2ee-1dbd-4e1b-b280-3e916ecb81c5",
