@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 12612,
-    "updatedAt": 1796281083096,
+    "rev": 12613,
+    "updatedAt": 1796281092154,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "093845c9-3bf9-4c01-bca1-e05fba7d3e0e",
+      "symbol": "FTK.DE",
+      "name": "flatexDEGIRO SE",
+      "type": "stock",
+      "currency": "EUR",
+      "exchange": "XETRA",
+      "mic": "XETRA",
+      "flag": "🇩🇪",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796281084603,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "2cbbeb2f-ff1f-4741-82dd-68acd1cb8ae0",
       "symbol": "GSK.L",
