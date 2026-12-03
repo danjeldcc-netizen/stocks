@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 14904,
-    "updatedAt": 1796303656425,
+    "rev": 14905,
+    "updatedAt": 1796303665194,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "96e908d1-d3f2-4823-9a64-72a22a90b272",
+      "symbol": "FTKN.DE",
+      "name": "flatexDEGIRO AG",
+      "type": "stock",
+      "currency": "USD",
+      "exchange": "XETRA",
+      "mic": "XETRA",
+      "flag": "🇩🇪",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796303657663,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "658e5f92-0c5f-407d-8221-4fb77027dee4",
       "symbol": "FTK.AT",
