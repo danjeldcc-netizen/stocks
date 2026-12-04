@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20258,
-    "updatedAt": 1796373162040,
+    "rev": 20259,
+    "updatedAt": 1796373178704,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "5d8d709b-9a2e-47cf-941c-caf57c54b3ed",
+      "symbol": "XDEQ",
+      "name": "Xtrackers MSCI World Quality",
+      "type": "stock",
+      "currency": "USD",
+      "exchange": "US",
+      "mic": "",
+      "flag": "🇺🇸",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796373169120,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "ad9ca49d-8e86-4549-8676-e69320710b5b",
       "symbol": "CEMQ.DE",
