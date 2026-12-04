@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21278,
-    "updatedAt": 1796382948742,
+    "rev": 21279,
+    "updatedAt": 1796382961794,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "09919d07-56b0-4688-b5d1-773cee13bd10",
+      "symbol": "EXPN.L",
+      "name": "EXPERIAN",
+      "type": "stock",
+      "currency": "GBP",
+      "exchange": "LSE",
+      "mic": "XLON",
+      "flag": "🇬🇧",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796382955775,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "3d67f5fa-1851-4580-afce-0909700118f9",
       "symbol": "COPX.L",
