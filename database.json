@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20524,
-    "updatedAt": 1796375711363,
+    "rev": 20525,
+    "updatedAt": 1796375723389,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -11,7 +11,7 @@
       "id": "a4216297-e796-4b2c-874c-2dd0cf14f021",
       "symbol": "XWEQ.DE",
       "name": "Xtrackers MSCI World Quality",
-      "type": "stock",
+      "type": "etf",
       "currency": "EUR",
       "exchange": "XETRA",
       "mic": "XETRA",
