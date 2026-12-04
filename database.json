@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21123,
-    "updatedAt": 1796381512281,
+    "rev": 21124,
+    "updatedAt": 1796381520843,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "6829a3c9-2319-4173-b5c4-f72c975b3d20",
+      "symbol": "4COP.DE",
+      "name": "Global X Copper Miners",
+      "type": "etf",
+      "currency": "EUR",
+      "exchange": "XETRA",
+      "mic": "XETRA",
+      "flag": "🇩🇪",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796381514426,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "a4216297-e796-4b2c-874c-2dd0cf14f021",
       "symbol": "XWEQ.DE",
