@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 22172,
-    "updatedAt": 1796391634838,
+    "rev": 22173,
+    "updatedAt": 1796391647794,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "aaa6da21-c9b6-4863-899e-1b5822df368e",
+      "symbol": "PETG.LJ",
+      "name": "Petrol",
+      "type": "stock",
+      "currency": "EUR",
+      "exchange": "Ljubljana",
+      "mic": "XLJU",
+      "flag": "🇸🇮",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796391641771,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "02a6e1ee-e0b3-47c0-bfb5-81fe0ea39dea",
       "symbol": "NLBR.LJ",
