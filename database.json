@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21240,
-    "updatedAt": 1796382589108,
+    "rev": 21241,
+    "updatedAt": 1796382597779,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -17,7 +17,7 @@
       "mic": "XETRA",
       "flag": "🇩🇪",
       "fv": null,
-      "mos1": null,
+      "mos1": 43.5,
       "mos2": null,
       "notes": "Je enako GDIG.IT",
       "addedAt": 1796381618679,
