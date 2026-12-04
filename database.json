@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20212,
-    "updatedAt": 1796372732565,
+    "rev": 20213,
+    "updatedAt": 1796372744730,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "ad9ca49d-8e86-4549-8676-e69320710b5b",
+      "symbol": "CEMQ.DE",
+      "name": "iShares Edge MSCI Europe",
+      "type": "etf",
+      "currency": "EUR",
+      "exchange": "XETRA",
+      "mic": "XETRA",
+      "flag": "🇩🇪",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796372737951,
+      "price": 12.65,
+      "prevClose": 12.670000076293945,
+      "source": "yh",
+      "demo": false,
+      "updated": 1796372738723
+    },
     {
       "id": "533a97d3-4cbf-4c1d-a046-f6af5c8073d0",
       "symbol": "REL.L",
