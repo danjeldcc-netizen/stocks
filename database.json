@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21108,
-    "updatedAt": 1796381373681,
+    "rev": 21109,
+    "updatedAt": 1796381382447,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -30,7 +30,7 @@
     {
       "id": "ad9ca49d-8e86-4549-8676-e69320710b5b",
       "symbol": "CEMQ.DE",
-      "name": "iShares Edge MSCI Europe",
+      "name": "iShares Quality MSCI Europe",
       "type": "etf",
       "currency": "EUR",
       "exchange": "XETRA",
