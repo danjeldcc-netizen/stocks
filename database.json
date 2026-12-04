@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20453,
-    "updatedAt": 1796374989994,
+    "rev": 20454,
+    "updatedAt": 1796375000240,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "a1aefbc7-1d20-4088-8c87-b048a946864c",
+      "symbol": "XWEQ",
+      "name": "Xtrackers MSCI World Quality UCITS",
+      "type": "stock",
+      "currency": "USD",
+      "exchange": "US",
+      "mic": "",
+      "flag": "🇺🇸",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796374994226,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "c0573f41-9fab-4e0f-a404-63ff2540724e",
       "symbol": "XDEQ.L",
