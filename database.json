@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20168,
-    "updatedAt": 1796372300166,
+    "rev": 20169,
+    "updatedAt": 1796372308817,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -41,26 +41,6 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796303657663,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
-      "demo": false,
-      "updated": null
-    },
-    {
-      "id": "658e5f92-0c5f-407d-8221-4fb77027dee4",
-      "symbol": "FTK.AT",
-      "name": "flatexDEGIRO SE",
-      "type": "stock",
-      "currency": "EUR",
-      "exchange": "Atene",
-      "mic": "XATH",
-      "flag": "🇬🇷",
-      "fv": null,
-      "mos1": null,
-      "mos2": null,
-      "notes": "",
-      "addedAt": 1796281170068,
       "price": null,
       "prevClose": null,
       "source": "pending",
