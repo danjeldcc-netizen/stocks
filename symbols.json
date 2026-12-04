@@ -1,5 +1,6 @@
 {
   "symbols": [
+    "REL.L",
     "FTK.A",
     "FTK.DE",
     "FTKN.DE",
@@ -21,8 +22,7 @@
     "AMZN",
     "GSK",
     "NGG",
-    "LGGNY",
-    "RELX.US"
+    "LGGNY"
   ],
-  "updatedAt": 1796372564018
+  "updatedAt": 1796372576836
 }
