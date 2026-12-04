@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 22566,
-    "updatedAt": 1796395426577,
+    "rev": 22567,
+    "updatedAt": 1796395443577,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -72,7 +72,7 @@
       "symbol": "EXPN.L",
       "name": "EXPERIAN",
       "type": "stock",
-      "currency": "GBP",
+      "currency": "GBp",
       "exchange": "LSE",
       "mic": "XLON",
       "flag": "🇬🇧",
@@ -81,11 +81,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796382955775,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 3203,
+      "prevClose": 3136,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796395431693
     },
     {
       "id": "3d67f5fa-1851-4580-afce-0909700118f9",
@@ -101,11 +101,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796382913105,
-      "price": 49.28,
+      "price": 49.59,
       "prevClose": 50.564998626708984,
       "source": "yh",
       "demo": false,
-      "updated": 1796390527511
+      "updated": 1796395435357
     },
     {
       "id": "2ad7c4c7-8970-4b84-a95a-c97fab99bd37",
@@ -121,11 +121,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796382767230,
-      "price": 38.065,
+      "price": 38.215,
       "prevClose": 38.974998474121094,
       "source": "yh",
       "demo": false,
-      "updated": 1796390527516
+      "updated": 1796395437248
     },
     {
       "id": "57454908-0165-4af9-9e97-6e8c195af72d",
