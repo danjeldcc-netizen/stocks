@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 22180,
-    "updatedAt": 1796391731574,
+    "rev": 22181,
+    "updatedAt": 1796391745237,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -17,7 +17,7 @@
       "mic": "XLJU",
       "flag": "🇸🇮",
       "fv": null,
-      "mos1": null,
+      "mos1": 50,
       "mos2": null,
       "notes": "",
       "addedAt": 1796391641771,
