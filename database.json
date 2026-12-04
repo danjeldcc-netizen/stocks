@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21101,
-    "updatedAt": 1796381311104,
+    "rev": 21102,
+    "updatedAt": 1796381319829,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -26,26 +26,6 @@
       "source": "yh",
       "demo": false,
       "updated": 1796379294872
-    },
-    {
-      "id": "13545390-cb54-4b0f-a69f-f542a15fb563",
-      "symbol": "XWQS.L",
-      "name": "Xtrackers MSCI World Quality",
-      "type": "etf",
-      "currency": "GBP",
-      "exchange": "LSE",
-      "mic": "XLON",
-      "flag": "🇬🇧",
-      "fv": null,
-      "mos1": null,
-      "mos2": null,
-      "notes": "",
-      "addedAt": 1796375432469,
-      "price": 42.775,
-      "prevClose": 42.90250015258789,
-      "source": "yh",
-      "demo": false,
-      "updated": 1796375613566
     },
     {
       "id": "a1aefbc7-1d20-4088-8c87-b048a946864c",
