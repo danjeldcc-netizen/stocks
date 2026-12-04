@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20889,
-    "updatedAt": 1796379343337,
+    "rev": 20890,
+    "updatedAt": 1796379357350,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -125,7 +125,7 @@
       "prevClose": 3099,
       "source": "yh",
       "demo": false,
-      "updated": 1796375650318
+      "updated": 1796379350359
     },
     {
       "id": "b83138d9-a72d-4ffa-88e8-e56244c560f8",
