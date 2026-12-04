@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21133,
-    "updatedAt": 1796381614321,
+    "rev": 21134,
+    "updatedAt": 1796381626760,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "57454908-0165-4af9-9e97-6e8c195af72d",
+      "symbol": "WMIN.DE",
+      "name": "VanEck S&P Global Mining",
+      "type": "etf",
+      "currency": "EUR",
+      "exchange": "XETRA",
+      "mic": "XETRA",
+      "flag": "🇩🇪",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796381618679,
+      "price": 49.43,
+      "prevClose": 50.790000915527344,
+      "source": "yh",
+      "demo": false,
+      "updated": 1796381620750
+    },
     {
       "id": "09e2e981-9cdb-48a5-abde-81dc4050d6a3",
       "symbol": "GDIG.IT",
