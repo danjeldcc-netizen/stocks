@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 22156,
-    "updatedAt": 1796391470965,
+    "rev": 22157,
+    "updatedAt": 1796391480273,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "9f28e598-7196-48a7-a27b-2cda20611990",
+      "symbol": "KRKG.LJ",
+      "name": "Krka d.d.",
+      "type": "stock",
+      "currency": "EUR",
+      "exchange": "Ljubljana",
+      "mic": "XLJU",
+      "flag": "🇸🇮",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796391474257,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "09919d07-56b0-4688-b5d1-773cee13bd10",
       "symbol": "EXPN.L",
