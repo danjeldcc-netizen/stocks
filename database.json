@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20171,
-    "updatedAt": 1796372326167,
+    "rev": 20172,
+    "updatedAt": 1796372339483,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "b83138d9-a72d-4ffa-88e8-e56244c560f8",
+      "symbol": "FTK.A",
+      "name": "Flatex",
+      "type": "stock",
+      "currency": "EUR",
+      "exchange": "US",
+      "mic": "",
+      "flag": "🇺🇸",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796372327466,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "95c3f60e-faaf-4eca-8ec2-c908492047fc",
       "symbol": "FTK.DE",
