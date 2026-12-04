@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20455,
-    "updatedAt": 1796375012450,
+    "rev": 20456,
+    "updatedAt": 1796375025105,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -12,7 +12,7 @@
       "symbol": "XWEQ",
       "name": "Xtrackers MSCI World Quality UCITS",
       "type": "etf",
-      "currency": "USD",
+      "currency": "EUR",
       "exchange": "US",
       "mic": "",
       "flag": "🇺🇸",
