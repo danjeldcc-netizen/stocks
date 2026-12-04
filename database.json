@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21102,
-    "updatedAt": 1796381319829,
+    "rev": 21103,
+    "updatedAt": 1796381329281,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -26,46 +26,6 @@
       "source": "yh",
       "demo": false,
       "updated": 1796379294872
-    },
-    {
-      "id": "a1aefbc7-1d20-4088-8c87-b048a946864c",
-      "symbol": "XWEQ",
-      "name": "Xtrackers MSCI World Quality UCITS",
-      "type": "etf",
-      "currency": "EUR",
-      "exchange": "US",
-      "mic": "",
-      "flag": "🇺🇸",
-      "fv": null,
-      "mos1": null,
-      "mos2": null,
-      "notes": "",
-      "addedAt": 1796374994226,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
-      "demo": false,
-      "updated": null
-    },
-    {
-      "id": "c0573f41-9fab-4e0f-a404-63ff2540724e",
-      "symbol": "XDEQ.L",
-      "name": "Xtrackers MSCI World Quality",
-      "type": "etf",
-      "currency": "GBP",
-      "exchange": "LSE",
-      "mic": "XLON",
-      "flag": "🇬🇧",
-      "fv": null,
-      "mos1": null,
-      "mos2": null,
-      "notes": "",
-      "addedAt": 1796373265883,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
-      "demo": false,
-      "updated": null
     },
     {
       "id": "ad9ca49d-8e86-4549-8676-e69320710b5b",
