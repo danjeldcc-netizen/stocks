@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 20194,
-    "updatedAt": 1796372563023,
+    "rev": 20195,
+    "updatedAt": 1796372575818,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
+    {
+      "id": "533a97d3-4cbf-4c1d-a046-f6af5c8073d0",
+      "symbol": "REL.L",
+      "name": "RELX",
+      "type": "stock",
+      "currency": "GBp",
+      "exchange": "LSE",
+      "mic": "XLON",
+      "flag": "🇬🇧",
+      "fv": null,
+      "mos1": 2724,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1796372565399,
+      "price": 3171,
+      "prevClose": 3137,
+      "source": "yh",
+      "demo": false,
+      "updated": 1796372568844
+    },
     {
       "id": "b83138d9-a72d-4ffa-88e8-e56244c560f8",
       "symbol": "FTK.A",
@@ -446,26 +466,6 @@
       "source": "gh",
       "demo": false,
       "updated": 1796255910221
-    },
-    {
-      "id": "4482a460-411c-4c81-b0cf-d7fa6f1b2937",
-      "symbol": "RELX.US",
-      "name": "RELX ADR",
-      "type": "stock",
-      "currency": "USD",
-      "exchange": "NYSE",
-      "mic": "",
-      "flag": "🇺🇸",
-      "fv": null,
-      "mos1": 37,
-      "mos2": 34,
-      "notes": "",
-      "addedAt": 1795429733581,
-      "price": 40.15,
-      "prevClose": 39.54,
-      "source": "td",
-      "demo": false,
-      "updated": 1795789636429
     }
   ],
   "views": [],
