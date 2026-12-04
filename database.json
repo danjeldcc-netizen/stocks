@@ -2,31 +2,11 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21258,
-    "updatedAt": 1796382753900,
+    "rev": 21259,
+    "updatedAt": 1796382762688,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
-    {
-      "id": "27a11ac1-706d-4044-9f7a-ee4bb356ffbc",
-      "symbol": "KOPG.L",
-      "name": "Global X Copper Miners",
-      "type": "etf",
-      "currency": "GBP",
-      "exchange": "LSE",
-      "mic": "XLON",
-      "flag": "🇬🇧",
-      "fv": null,
-      "mos1": null,
-      "mos2": null,
-      "notes": "",
-      "addedAt": 1796382727020,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
-      "demo": false,
-      "updated": null
-    },
     {
       "id": "57454908-0165-4af9-9e97-6e8c195af72d",
       "symbol": "WMIN.DE",
