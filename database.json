@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 21283,
-    "updatedAt": 1796383002778,
+    "rev": 21284,
+    "updatedAt": 1796383016570,
     "device": "a8fa7cbb-c900-47ba-ab51-d7e09181efd6"
   },
   "items": [
@@ -61,11 +61,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796382767230,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 37.915,
+      "prevClose": 38.974998474121094,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1796383010555
     },
     {
       "id": "57454908-0165-4af9-9e97-6e8c195af72d",
@@ -85,7 +85,7 @@
       "prevClose": 50.790000915527344,
       "source": "yh",
       "demo": false,
-      "updated": 1796381620750
+      "updated": 1796383010568
     },
     {
       "id": "6829a3c9-2319-4173-b5c4-f72c975b3d20",
