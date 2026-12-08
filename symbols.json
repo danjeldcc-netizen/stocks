@@ -1,5 +1,6 @@
 {
   "symbols": [
+    "URA",
     "PETG.LJ",
     "NLBR.LJ",
     "KRKG.LJ",
@@ -11,9 +12,7 @@
     "XWEQ.DE",
     "CEMQ.DE",
     "REL.L",
-    "FTK.A",
     "FTK.DE",
-    "FTKN.DE",
     "GSK.L",
     "SHEL.L",
     "BP.L",
@@ -34,5 +33,5 @@
     "NGG",
     "LGGNY"
   ],
-  "updatedAt": 1796396555750
+  "updatedAt": 1796712380672
 }
