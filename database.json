@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 22691,
-    "updatedAt": 1796712443365,
+    "rev": 22692,
+    "updatedAt": 1796712457098,
     "device": "413c25a2-6d9a-41e5-a13e-df66a43a8d21"
   },
   "items": [
@@ -126,26 +126,6 @@
       "source": "gh",
       "demo": false,
       "updated": 1796702513724
-    },
-    {
-      "id": "2ad7c4c7-8970-4b84-a95a-c97fab99bd37",
-      "symbol": "COPG.L",
-      "name": "Global X Copper Miners",
-      "type": "etf",
-      "currency": "GBP",
-      "exchange": "LSE",
-      "mic": "XLON",
-      "flag": "🇬🇧",
-      "fv": null,
-      "mos1": null,
-      "mos2": null,
-      "notes": "",
-      "addedAt": 1796382767230,
-      "price": 37.755,
-      "prevClose": 38.974998474121094,
-      "source": "gh",
-      "demo": false,
-      "updated": 1796702514113
     },
     {
       "id": "57454908-0165-4af9-9e97-6e8c195af72d",
