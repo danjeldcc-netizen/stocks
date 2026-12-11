@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 28908,
-    "updatedAt": 1796978839726,
+    "rev": 28909,
+    "updatedAt": 1796978853241,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
@@ -13,7 +13,7 @@
       "name": "Exelixis Inc",
       "type": "stock",
       "currency": "USD",
-      "exchange": "NasdaqGS",
+      "exchange": "NASDAQ",
       "mic": "",
       "flag": "🇺🇸",
       "fv": null,
@@ -21,11 +21,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796906116236,
-      "price": 68.68,
-      "prevClose": 69.0999984741211,
-      "source": "yh",
+      "price": 68.49,
+      "prevClose": 69.099998,
+      "source": "td",
       "demo": false,
-      "updated": 1796917413518
+      "updated": 1796978841235
     },
     {
       "id": "0d15e195-81c9-4a2f-bc84-8f3ec911ac84",
