@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 31970,
-    "updatedAt": 1797241514286,
+    "rev": 31971,
+    "updatedAt": 1797241528374,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
+    {
+      "id": "2308b4c2-e1f6-42d6-9903-02597b8c4596",
+      "symbol": "AIRP.PA",
+      "name": "Air Liquide SA",
+      "type": "stock",
+      "currency": "EUR",
+      "exchange": "Euronext Paris",
+      "mic": "XPAR",
+      "flag": "🇫🇷",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1797241516361,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "21d7d646-c010-4dcc-aa66-27cc3cb799c8",
       "symbol": "AIRP",
