@@ -1,5 +1,6 @@
 {
   "symbols": [
+    "AIRP.PA",
     "AIRP",
     "ADYEN.AS",
     "EXEL",
@@ -34,5 +35,5 @@
     "NGG",
     "LGGNY"
   ],
-  "updatedAt": 1797241515593
+  "updatedAt": 1797241529471
 }
