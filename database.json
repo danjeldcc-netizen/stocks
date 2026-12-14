@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 33644,
-    "updatedAt": 1797257587892,
+    "rev": 33645,
+    "updatedAt": 1797257608886,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
@@ -53,7 +53,7 @@
       "name": "Adyen",
       "type": "stock",
       "currency": "EUR",
-      "exchange": "Euronext Amsterdam",
+      "exchange": "Amsterdam",
       "mic": "XAMS",
       "flag": "🇳🇱",
       "fv": null,
@@ -61,11 +61,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1797230401791,
-      "price": null,
-      "prevClose": null,
-      "source": "pending",
+      "price": 804.9,
+      "prevClose": 809.5999755859375,
+      "source": "yh",
       "demo": false,
-      "updated": null
+      "updated": 1797257597308
     },
     {
       "id": "a6e09775-f10c-407e-b794-ceb89c5ec16c",
