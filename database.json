@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 30802,
-    "updatedAt": 1797230353350,
+    "rev": 30803,
+    "updatedAt": 1797230364153,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
+    {
+      "id": "ded4147e-174e-4a2c-9781-fea0f6dde0be",
+      "symbol": "ADYN",
+      "name": "Adyen NV",
+      "type": "stock",
+      "currency": "EUR",
+      "exchange": "US",
+      "mic": "",
+      "flag": "🇺🇸",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1797230358132,
+      "price": null,
+      "prevClose": null,
+      "source": "pending",
+      "demo": false,
+      "updated": null
+    },
     {
       "id": "a6e09775-f10c-407e-b794-ceb89c5ec16c",
       "symbol": "EXEL",
