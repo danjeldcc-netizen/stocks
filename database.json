@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 52457,
-    "updatedAt": 1798035179541,
+    "rev": 52458,
+    "updatedAt": 1798035192292,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
+    {
+      "id": "4167f600-355b-479f-8ba3-50d85055b177",
+      "symbol": "URA",
+      "name": "Global X Uranium ETF",
+      "type": "etf",
+      "currency": "USD",
+      "exchange": "NYSEArca",
+      "mic": "",
+      "flag": "🇺🇸",
+      "fv": null,
+      "mos1": 29,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1798035186283,
+      "price": 30.03,
+      "prevClose": 30.290000915527344,
+      "source": "gh",
+      "demo": false,
+      "updated": 1798031705791
+    },
     {
       "id": "a4216297-e796-4b2c-874c-2dd0cf14f021",
       "symbol": "XWEQ.DE",
