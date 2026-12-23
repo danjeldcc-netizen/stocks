@@ -1,4 +1,30 @@
 {
-  "symbols": [],
-  "updatedAt": 1798035043815
+  "symbols": [
+    "XWEQ.DE",
+    "CEMQ.DE",
+    "REL.L",
+    "FTK.A",
+    "FTK.DE",
+    "FTKN.DE",
+    "GSK.L",
+    "SHEL.L",
+    "BP.L",
+    "LLOY.L",
+    "SVT.L",
+    "HSBA.L",
+    "RIO.L",
+    "BATS.L",
+    "AZN.L",
+    "RMV.L",
+    "IQQD.DE",
+    "RMD",
+    "ZTS",
+    "AVVIY",
+    "AZN",
+    "AMZN",
+    "GSK",
+    "NGG",
+    "LGGNY"
+  ],
+  "updatedAt": 1798035060976
 }
