@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 52426,
-    "updatedAt": 1798022902316,
+    "rev": 52427,
+    "updatedAt": 1798034848267,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
@@ -61,11 +61,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1797230401791,
-      "price": 853.1,
-      "prevClose": 817.0999755859375,
+      "price": 859.2,
+      "prevClose": 853.0999755859375,
       "source": "gh",
       "demo": false,
-      "updated": 1798002329158
+      "updated": 1798031704852
     },
     {
       "id": "a6e09775-f10c-407e-b794-ceb89c5ec16c",
@@ -85,7 +85,7 @@
       "prevClose": 68.41999816894531,
       "source": "gh",
       "demo": false,
-      "updated": 1798002329609
+      "updated": 1798031705253
     },
     {
       "id": "0d15e195-81c9-4a2f-bc84-8f3ec911ac84",
@@ -105,7 +105,7 @@
       "prevClose": 30.290000915527344,
       "source": "gh",
       "demo": false,
-      "updated": 1798002330072
+      "updated": 1798031705791
     },
     {
       "id": "aaa6da21-c9b6-4863-899e-1b5822df368e",
@@ -181,11 +181,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796382955775,
-      "price": 3245,
-      "prevClose": 3136,
+      "price": 3254,
+      "prevClose": 3245,
       "source": "gh",
       "demo": false,
-      "updated": 1798002331884
+      "updated": 1798031707465
     },
     {
       "id": "57454908-0165-4af9-9e97-6e8c195af72d",
@@ -201,11 +201,11 @@
       "mos2": null,
       "notes": "Je enako GDIG.IT",
       "addedAt": 1796381618679,
-      "price": 48.655,
-      "prevClose": 47.02000045776367,
+      "price": 49.3,
+      "prevClose": 48.654998779296875,
       "source": "gh",
       "demo": false,
-      "updated": 1798002332330
+      "updated": 1798031707870
     },
     {
       "id": "6829a3c9-2319-4173-b5c4-f72c975b3d20",
@@ -221,11 +221,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796381514426,
-      "price": 43.77,
-      "prevClose": 42.15999984741211,
+      "price": 44.5,
+      "prevClose": 43.77000045776367,
       "source": "gh",
       "demo": false,
-      "updated": 1798002332777
+      "updated": 1798031708275
     },
     {
       "id": "a4216297-e796-4b2c-874c-2dd0cf14f021",
@@ -241,11 +241,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796375705354,
-      "price": 50.54,
-      "prevClose": 48.70000076293945,
+      "price": 50.87,
+      "prevClose": 50.540000915527344,
       "source": "gh",
       "demo": false,
-      "updated": 1798002333225
+      "updated": 1798031708696
     },
     {
       "id": "ad9ca49d-8e86-4549-8676-e69320710b5b",
@@ -261,11 +261,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796372737951,
-      "price": 12.62,
-      "prevClose": 12.244000434875488,
+      "price": 12.74,
+      "prevClose": 12.619999885559082,
       "source": "gh",
       "demo": false,
-      "updated": 1798002333667
+      "updated": 1798031709094
     },
     {
       "id": "533a97d3-4cbf-4c1d-a046-f6af5c8073d0",
@@ -281,11 +281,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796372565399,
-      "price": 3327,
-      "prevClose": 3252,
+      "price": 3348,
+      "prevClose": 3327,
       "source": "gh",
       "demo": false,
-      "updated": 1798002334149
+      "updated": 1798031709545
     },
     {
       "id": "95c3f60e-faaf-4eca-8ec2-c908492047fc",
@@ -301,11 +301,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796372254836,
-      "price": 25.32,
-      "prevClose": 25.139999389648438,
+      "price": 25.7,
+      "prevClose": 25.31999969482422,
       "source": "gh",
       "demo": false,
-      "updated": 1798002334605
+      "updated": 1798031709965
     },
     {
       "id": "2cbbeb2f-ff1f-4741-82dd-68acd1cb8ae0",
@@ -321,11 +321,11 @@
       "mos2": 1550,
       "notes": "",
       "addedAt": 1796127680990,
-      "price": 1900,
-      "prevClose": 1876,
+      "price": 1913.5,
+      "prevClose": 1900,
       "source": "gh",
       "demo": false,
-      "updated": 1798002335098
+      "updated": 1798031710396
     },
     {
       "id": "2e8901f8-4b8b-4f13-a937-7a429ee943a9",
@@ -341,11 +341,11 @@
       "mos2": null,
       "notes": "ciklično",
       "addedAt": 1796127535712,
-      "price": 3811.5,
-      "prevClose": 3665,
+      "price": 3802.5,
+      "prevClose": 3811.5,
       "source": "gh",
       "demo": false,
-      "updated": 1798002335562
+      "updated": 1798031710902
     },
     {
       "id": "64a93bac-e9b9-49b1-b0f2-3720a7f5e21a",
@@ -361,11 +361,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796123604884,
-      "price": 566.4,
-      "prevClose": 545.9000244140625,
+      "price": 561.4,
+      "prevClose": 566.4000244140625,
       "source": "gh",
       "demo": false,
-      "updated": 1798002336047
+      "updated": 1798031711355
     },
     {
       "id": "23679907-31bf-4b63-ab7d-447d839efb1c",
@@ -381,11 +381,11 @@
       "mos2": 90,
       "notes": "",
       "addedAt": 1796108192187,
-      "price": 92.98,
-      "prevClose": 91.81999969482422,
+      "price": 94.56,
+      "prevClose": 92.9800033569336,
       "source": "gh",
       "demo": false,
-      "updated": 1798002336522
+      "updated": 1798031711780
     },
     {
       "id": "109f891e-242c-4bcb-b108-11b7b3a7e8a4",
@@ -401,11 +401,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796108017447,
-      "price": 3190,
-      "prevClose": 3218,
+      "price": 3192,
+      "prevClose": 3190,
       "source": "gh",
       "demo": false,
-      "updated": 1798002336997
+      "updated": 1798031712208
     },
     {
       "id": "25b0d7c6-a242-4cb7-965b-b106f8e7184c",
@@ -421,11 +421,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107920394,
-      "price": 1201,
-      "prevClose": 1192,
+      "price": 1227.6,
+      "prevClose": 1201,
       "source": "gh",
       "demo": false,
-      "updated": 1798002337555
+      "updated": 1798031712638
     },
     {
       "id": "4001f960-c05b-4402-9647-8951edc1e4c0",
@@ -441,11 +441,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107813370,
-      "price": 6021,
-      "prevClose": 6003,
+      "price": 6085,
+      "prevClose": 6021,
       "source": "gh",
       "demo": false,
-      "updated": 1798002338028
+      "updated": 1798031713079
     },
     {
       "id": "2a19336c-2d91-4231-99ba-d203c71bbeec",
@@ -461,11 +461,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107634259,
-      "price": 4485,
-      "prevClose": 4440,
+      "price": 4521.4,
+      "prevClose": 4485,
       "source": "gh",
       "demo": false,
-      "updated": 1798002338500
+      "updated": 1798031713511
     },
     {
       "id": "ab55adc4-916c-47e9-b836-c44b3016bf6b",
@@ -481,11 +481,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796107520990,
-      "price": 13714,
-      "prevClose": 13652,
+      "price": 13862,
+      "prevClose": 13714,
       "source": "gh",
       "demo": false,
-      "updated": 1798002339041
+      "updated": 1798031713953
     },
     {
       "id": "99378432-4645-4f02-bdac-e5ed8f2fa275",
@@ -501,11 +501,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796050287450,
-      "price": 554.4,
-      "prevClose": 541.7999877929688,
+      "price": 557.2,
+      "prevClose": 554.4000244140625,
       "source": "gh",
       "demo": false,
-      "updated": 1798002339520
+      "updated": 1798031714377
     },
     {
       "id": "664ed701-b8c2-494b-aad5-745e4fac6cda",
@@ -521,11 +521,11 @@
       "mos2": null,
       "notes": "",
       "addedAt": 1796037101575,
-      "price": 12.076,
-      "prevClose": 11.789999961853027,
+      "price": 12.17,
+      "prevClose": 12.076000213623047,
       "source": "gh",
       "demo": false,
-      "updated": 1798002339982
+      "updated": 1798031714800
     },
     {
       "id": "5e54f2ee-1dbd-4e1b-b280-3e916ecb81c5",
@@ -545,7 +545,7 @@
       "prevClose": 240.82000732421875,
       "source": "gh",
       "demo": false,
-      "updated": 1798002340504
+      "updated": 1798031715220
     },
     {
       "id": "1ed5dc6c-44e1-403f-80af-7bc43282ec0e",
@@ -565,7 +565,7 @@
       "prevClose": 80.33000183105469,
       "source": "gh",
       "demo": false,
-      "updated": 1798002340965
+      "updated": 1798031715641
     },
     {
       "id": "63187155-871b-422a-b8cf-a1fbe6e6080d",
@@ -585,7 +585,7 @@
       "prevClose": 19.030000686645508,
       "source": "gh",
       "demo": false,
-      "updated": 1798002341426
+      "updated": 1798031716054
     },
     {
       "id": "3da034c9-ee1a-44bf-aa90-523ceba9ba03",
@@ -605,7 +605,7 @@
       "prevClose": 173.3000030517578,
       "source": "gh",
       "demo": false,
-      "updated": 1798002341894
+      "updated": 1798031716486
     },
     {
       "id": "2bd2319c-2791-49e8-90f7-d4e668051d3d",
@@ -625,7 +625,7 @@
       "prevClose": 264.3800048828125,
       "source": "gh",
       "demo": false,
-      "updated": 1798002342348
+      "updated": 1798031716870
     },
     {
       "id": "6d435c2b-a425-4b1e-904b-8b3859e21998",
@@ -645,7 +645,7 @@
       "prevClose": 47.869998931884766,
       "source": "gh",
       "demo": false,
-      "updated": 1798002342822
+      "updated": 1798031717305
     },
     {
       "id": "b3e3f51b-c8d7-401a-99bd-a034b5bf988b",
@@ -665,7 +665,7 @@
       "prevClose": 79.55000305175781,
       "source": "gh",
       "demo": false,
-      "updated": 1798002343285
+      "updated": 1798031717716
     },
     {
       "id": "d15a5d4f-bd40-48a6-908f-26faf8de6b1a",
@@ -685,7 +685,7 @@
       "prevClose": 18.850000381469727,
       "source": "gh",
       "demo": false,
-      "updated": 1798002343736
+      "updated": 1798031718149
     }
   ],
   "views": [],
