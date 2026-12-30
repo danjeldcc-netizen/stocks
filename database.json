@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 64600,
-    "updatedAt": 1798612375806,
+    "rev": 64601,
+    "updatedAt": 1798612388628,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
@@ -17,7 +17,7 @@
       "mic": "",
       "flag": "🇺🇸",
       "fv": null,
-      "mos1": null,
+      "mos1": 54.3,
       "mos2": null,
       "notes": "",
       "addedAt": 1798612342649,
