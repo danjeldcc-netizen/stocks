@@ -2,11 +2,31 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 64596,
-    "updatedAt": 1798612335825,
+    "rev": 64597,
+    "updatedAt": 1798612348963,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
+    {
+      "id": "7a2aa087-b59d-49ca-966b-cadb66efa8cd",
+      "symbol": "BMY",
+      "name": "Bristol-Myers Squibb",
+      "type": "stock",
+      "currency": "USD",
+      "exchange": "NYSE",
+      "mic": "",
+      "flag": "🇺🇸",
+      "fv": null,
+      "mos1": null,
+      "mos2": null,
+      "notes": "",
+      "addedAt": 1798612342649,
+      "price": 56.41,
+      "prevClose": 56.93,
+      "source": "td",
+      "demo": false,
+      "updated": 1798612342960
+    },
     {
       "id": "4167f600-355b-479f-8ba3-50d85055b177",
       "symbol": "URA",
