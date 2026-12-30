@@ -2,8 +2,8 @@
   "app": "mos-desk-db",
   "version": 9,
   "meta": {
-    "rev": 64604,
-    "updatedAt": 1798612414643,
+    "rev": 64605,
+    "updatedAt": 1798612424965,
     "device": "71b0cb1a-f9ca-4a24-a9f0-a70e99f8d51f"
   },
   "items": [
@@ -18,7 +18,7 @@
       "flag": "🇺🇸",
       "fv": null,
       "mos1": 54.3,
-      "mos2": null,
+      "mos2": 50.8,
       "notes": "",
       "addedAt": 1798612342649,
       "price": 56.41,
